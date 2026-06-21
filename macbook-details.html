@@ -1,0 +1,52 @@
+<div class="container">
+    <link rel="stylesheet" href="style.css">
+
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400" alt="MacBook Air">
+
+<div class="details">
+
+<h1>💻 MacBook Air</h1>
+
+<p class="price">₹99,999</p>
+
+<p>
+Ultra-thin Apple MacBook Air powered by M3 Chip
+for fast performance and long battery life.
+</p>
+
+<h3>Features</h3>
+
+<ul>
+<li>Apple M3 Chip</li>
+<li>13.6-inch Retina Display</li>
+<li>16GB RAM</li>
+<li>512GB SSD</li>
+<li>18 Hours Battery Backup</li>
+</ul>
+
+<button>
+    <button onclick="addToCart()">Add To Cart</button>
+
+<script>
+function addToCart() {
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+cart.push({
+    name: "MacBook Air",
+    price: 99999
+});
+
+localStorage.setItem("cart", JSON.stringify(cart));
+
+alert("Product Added To Cart!");
+
+window.location.href = "cart.html";
+}
+</script>
+</button>
+<a href="products.html"><button>Back</button></a>
+
+</div>
+
+</div>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Cart</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+nav{
+    background:#111;
+    padding:15px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+h1{
+    text-align:center;
+    margin:20px;
+}
+
+#cart-items{
+    width:80%;
+    margin:auto;
+}
+
+.cart-item{
+    background:white;
+    padding:15px;
+    margin:10px 0;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+.total{
+    text-align:center;
+    margin-top:20px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.checkout{
+    display:block;
+    width:200px;
+    margin:20px auto;
+    padding:12px;
+    text-align:center;
+    background:#007bff;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="cart.html">Cart</a></li>
+<li><a href="login.html">Login</a></li>
+<li><a href="register.html">Register</a></li>
+</ul>
+</nav>
+
+<h1>🛒 Shopping Cart</h1>
+
+<div id="cart-items"></div>
+
+<div class="total">
+Total: ₹<span id="total">0</span>
+</div>
+
+<a href="order-success.html" class="checkout">
+Checkout
+</a>
+<button onclick="checkout()" class="checkout-btn">
+    ✅ Checkout
+</button>
+
+<button onclick="clearCart()" class="clear-btn">
+    🗑 Empty Cart
+</button>
+
+<script src="cart.js"></script>
+
+</body>
+</html>

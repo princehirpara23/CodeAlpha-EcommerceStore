@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mechanical Keyboard</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart</a>
+<a href="login.html">Login</a>
+<a href="register.html">Register</a>
+</div>
+
+<div class="container">
+
+<img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400">
+
+<div class="details">
+
+<h1>⌨ Mechanical Keyboard</h1>
+
+<p class="price">₹3,999</p>
+
+<p>
+RGB Mechanical Gaming Keyboard with
+Blue Switches, Anti-Ghosting Keys and
+Premium Build Quality.
+</p>
+
+<h3>Features</h3>
+
+<ul>
+<li>RGB Lighting</li>
+<li>Blue Mechanical Switches</li>
+<li>Gaming Mode</li>
+<li>USB Connectivity</li>
+<li>Anti-Ghosting Keys</li>
+</ul>
+
+<button><button onclick="addToCart()">Add To Cart</button>
+
+<script>
+function addToCart() {
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+cart.push({
+    name: "Mechanical Keyboard",
+price: 3999
+});
+
+localStorage.setItem("cart", JSON.stringify(cart));
+
+alert("Product Added To Cart!");
+
+window.location.href = "cart.html";
+}
+</script></button>
+
+<a href="products.html">
+<button>Back</button>
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

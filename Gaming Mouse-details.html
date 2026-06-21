@@ -1,0 +1,50 @@
+<div class="container">
+    <link rel="stylesheet" href="style.css">
+
+<img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=400" alt="Gaming Mouse">
+
+<div class="details">
+
+<h1>🖱 Gaming Mouse</h1>
+
+<p class="price">₹1,999</p>
+
+<p>
+High-performance RGB gaming mouse with
+adjustable DPI and ergonomic design.
+</p>
+
+<h3>Features</h3>
+
+<ul>
+<li>16000 DPI Sensor</li>
+<li>RGB Lighting</li>
+<li>7 Programmable Buttons</li>
+<li>Ergonomic Design</li>
+<li>Gaming Grade Sensor</li>
+</ul>
+
+<button><button onclick="addToCart()">Add To Cart</button>
+
+<script>
+function addToCart() {
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+cart.push({
+    name: "Gaming Mouse",
+price: 1999
+});
+
+localStorage.setItem("cart", JSON.stringify(cart));
+
+alert("Product Added To Cart!");
+
+window.location.href = "cart.html";
+}
+</script></button>
+<a href="products.html"><button>Back</button></a>
+
+</div>
+
+</div>

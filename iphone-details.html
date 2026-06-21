@@ -1,0 +1,50 @@
+<div class="container">
+    <link rel="stylesheet" href="style.css">
+
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="iPhone 16">
+
+<div class="details">
+
+<h1>📱 iPhone 16</h1>
+
+<p class="price">₹79,999</p>
+
+<p>
+The latest Apple iPhone featuring A18 Bionic Chip,
+48MP Camera, Dynamic Island and 5G Connectivity.
+</p>
+
+<h3>Features</h3>
+
+<ul>
+<li>48MP Main Camera</li>
+<li>A18 Bionic Chip</li>
+<li>128GB Storage</li>
+<li>6.1-inch Super Retina Display</li>
+<li>5G Connectivity</li>
+</ul>
+
+<button><button onclick="addToCart()">Add To Cart</button>
+
+<script>
+function addToCart() {
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+cart.push({
+   name: "iPhone 16",
+price: 79999
+});
+
+localStorage.setItem("cart", JSON.stringify(cart));
+
+alert("Product Added To Cart!");
+
+window.location.href = "cart.html";
+}
+</script></button>
+<a href="products.html"><button>Back</button></a>
+
+</div>
+
+</div>

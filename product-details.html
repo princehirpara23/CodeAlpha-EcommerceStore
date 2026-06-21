@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        nav{
+            background:#111;
+            color:white;
+            padding:20px;
+            text-align:center;
+            font-size:24px;
+            font-weight:bold;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:50px auto;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+
+            display:flex;
+            gap:40px;
+            align-items:center;
+        }
+
+        .product-image img{
+            width:350px;
+            border-radius:10px;
+        }
+
+        .product-info h1{
+            font-size:36px;
+            margin-bottom:15px;
+        }
+
+        .price{
+            font-size:28px;
+            color:#007bff;
+            margin-bottom:15px;
+            font-weight:bold;
+        }
+
+        .rating{
+            color:gold;
+            margin-bottom:15px;
+            font-size:20px;
+        }
+
+        .description{
+            margin-bottom:20px;
+            line-height:1.6;
+        }
+
+        .stock{
+            color:green;
+            font-weight:bold;
+            margin-bottom:20px;
+        }
+
+        button{
+            background:#007bff;
+            color:white;
+            border:none;
+            padding:12px 25px;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#0056b3;
+        }
+
+        @media(max-width:768px){
+            .container{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .product-image img{
+                width:100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>TechStore</nav>
+
+    <div class="container">
+
+        <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600" alt="iPhone 16">
+        </div>
+
+        <div class="product-info">
+
+            <h1>iPhone 16</h1>
+
+            <div class="price">₹79,999</div>
+
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+
+            <p class="description">
+                The iPhone 16 features a powerful processor,
+                advanced camera system, long battery life,
+                and premium design. Perfect for photography,
+                gaming, and everyday use.
+            </p>
+
+            <p class="stock">✅ In Stock (25 Available)</p>
+
+            <button>Add To Cart</button>
+            
+
+        </div>
+        
+
+    </div>
+
+</body>
+</html>
